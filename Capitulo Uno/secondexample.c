@@ -6,7 +6,7 @@ int main(){
     double d;
 
     c = 'X';
-    f = 100.123;
+    f = 100.123f;
     d = 123.009;
     
     printf("c es %c, ", c);
