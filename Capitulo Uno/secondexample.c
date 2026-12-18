@@ -9,7 +9,7 @@ int main(){
     f = 100.123f;
     d = 123.009;
     
-    printf("c es %c, ", c);
-    printf("f es %f, ", f);
-    printf("d es %f, ", d);
+    printf("c is %c, ", c);
+    printf("f is %f, ", f);
+    printf("d is %f, ", d);
 }

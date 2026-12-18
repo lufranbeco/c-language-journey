@@ -3,5 +3,5 @@
 int main(void){
     int num;
     num = 100;
-    printf("El valor es %d", num);
+    printf("The value is %d", num);
 }
