@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno",
-      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/build/Debug/outDebug",
+      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/scanf",
+      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/scanf/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
