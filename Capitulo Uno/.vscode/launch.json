@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/scanf",
-      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/scanf/build/Debug/outDebug",
+      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/arithmetic operators",
+      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/arithmetic operators/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
