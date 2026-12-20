@@ -12,6 +12,6 @@ int main(){
     // Now it calculates the jovian years
     jovian_years = earth_days / (365.0 * 12.0);
 
-    // ShowQ the result
+    // Show the result
     printf("Equivalent to Jovian years: %f", jovian_years);
 }
