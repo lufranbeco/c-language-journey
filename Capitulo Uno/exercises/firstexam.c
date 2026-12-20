@@ -1,62 +1,62 @@
 #include <stdio.h>
 int main(){
-    int lotesprocesados=0, loteMasAlto=0, loteMasBajo=0, primeraVuelta=0, lote=1, codigo=0, acumuladorVoltaje, acumuladorPlacasAprobadas=0, acumuladorPlacasDefectuosas=0;
-    char opcion;
-    float promedioGeneral=0.0, voltaje=0.0, promedio=0.0, promedioMasAlto=0.0, promedioMasBajo=0.0, porcentajeAprobada=0.0, porcentajeDefectuosa=0.0;
+    int processedBatches=0, highestBatch=0, lowestBatch=0, firstRun=0, batch=1, code=0, voltageAccumulator, approvedBoardsAccumulator=0, defectiveBoardsAccumulator=0;
+    char option;
+    float overallAverage=0.0, voltage=0.0, average=0.0, highestAverage=0.0, lowestAverage=0.0, approvedPercentage=0.0, defectivePercentage=0.0;
 
     do {
-        promedio = 0.0;
-        voltaje = 0.0;
+        average = 0.0;
+        voltage = 0.0;
         for(int i=1; i<5; i++){
             do{
-            printf("Ingrese el codigo de 12 digitos de la placa No. %d: ", i);
-            scanf("%d", &codigo);
-            } while(codigo < 0 && codigo > 999999999999);
+            printf("Enter the 12-digit code of board No. %d: ", i);
+            scanf("%d", &code);
+            } while(code < 0 && code > 999999999999);
             do{
-            printf("Ingrese el voltaje medido de la placa: ");
-            scanf("%f", &voltaje);
-            } while(voltaje<0.0 || voltaje>15.01);
-            if(voltaje>4.7 && voltaje < 5.1){
-                acumuladorPlacasAprobadas++;
+            printf("Enter the measured voltage of the board: ");
+            scanf("%f", &voltage);
+            } while(voltage<0.0 || voltage>15.01);
+            if(voltage>4.7 && voltage < 5.1){
+                approvedBoardsAccumulator++;
             } else {
-                acumuladorPlacasDefectuosas++;
+                defectiveBoardsAccumulator++;
             }
-            promedio=promedio + voltaje;
+            average=average + voltage;
         }     
-        promedio=promedio/4;
+        average=average/4;
 
-        if(!primeraVuelta){
-            promedioMasAlto = promedio;
-            promedioMasBajo = promedio;
-            loteMasBajo = lote;
-            primeraVuelta=1;
+        if(!firstRun){
+            highestAverage = average;
+            lowestAverage = average;
+            lowestBatch = batch;
+            firstRun=1;
         }
 
-        if(promedio>promedioMasAlto){
-            promedioMasAlto = promedio;
-            loteMasAlto = lote;
+        if(average>highestAverage){
+            highestAverage = average;
+            highestBatch = batch;
         }
 
-        if(promedio < promedioMasBajo){
-            promedioMasBajo = promedio;
-            loteMasBajo = lote;
+        if(average < lowestAverage){
+            lowestAverage = average;
+            lowestBatch = batch;
         }
 
-        printf("\nEl voltaje promedio de las 4 placas es de %.2f\n", promedio);
-        printf("Quiere ingresar otro lote? s/n: ");
-        scanf(" %c", &opcion);
-        lote = lote+1;
-        promedioGeneral=promedioGeneral+promedio;
-    } while(opcion=='s' || opcion=='S');
-    promedioGeneral=promedioGeneral/lote;
-    lotesprocesados = lote - 1;
-    porcentajeAprobada = (acumuladorPlacasAprobadas * 100) / (lotesprocesados * 4);
-    porcentajeDefectuosa = (acumuladorPlacasDefectuosas * 100) / (lotesprocesados * 4);
+        printf("\nThe average voltage of the 4 boards is %.2f\n", average);
+        printf("Do you want to enter another batch? y/n: ");
+        scanf(" %c", &option);
+        batch = batch+1;
+        overallAverage=overallAverage+average;
+    } while(option=='s' || option=='S');
+    overallAverage=overallAverage/batch;
+    processedBatches = batch - 1;
+    approvedPercentage = (approvedBoardsAccumulator * 100) / (processedBatches * 4);
+    defectivePercentage = (defectiveBoardsAccumulator * 100) / (processedBatches * 4);
     
-    printf("\nEl porcentaje de placas aprobadas es de %.1f%%\n", porcentajeAprobada);
-    printf("El porcentaje de placas defectuosas es de %.1f%%\n", porcentajeDefectuosa);
-    printf("El lote con el promedio mas alto fue el No. %d con %.1fV\n", loteMasAlto, promedioMasAlto);
-    printf("El lote con el promedio mas bajo fue el No. %d con %.1fV\n", loteMasBajo, promedioMasBajo);
-    printf("El promedio general de voltaje de todas las placas evaluadas es de: %.1fV",promedioGeneral);
-    printf("\nLa cantidad de lotes procesados es de: %d\n", lotesprocesados);
+    printf("\nThe percentage of approved boards is %.1f%%\n", approvedPercentage);
+    printf("The percentage of defective boards is %.1f%%\n", defectivePercentage);
+    printf("The batch with the highest average was No. %d with %.1fV\n", highestBatch, highestAverage);
+    printf("The batch with the lowest average was No. %d with %.1fV\n", lowestBatch, lowestAverage);
+    printf("The overall average voltage of all evaluated boards is: %.1fV",overallAverage);
+    printf("\nThe number of processed batches is: %d\n", processedBatches);
 }
