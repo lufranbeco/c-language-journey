@@ -3,7 +3,7 @@
 int get_sqr(){
     int num;
 
-    printf("Introduzca un numero: ");
+    printf("Enter a number: ");
     scanf("%d", &num);
     return num*num;
 }
@@ -11,5 +11,5 @@ int get_sqr(){
 int main(){
     int sqr;
     sqr = get_sqr();
-    printf("Cuadrado: %d", sqr);
+    printf("Squar: %d", sqr);
 }
