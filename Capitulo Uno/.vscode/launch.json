@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/functionsreturns",
-      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/functionsreturns/build/Debug/outDebug",
+      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/functions/functionsreturns",
+      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Capitulo Uno/functions/functionsreturns/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
