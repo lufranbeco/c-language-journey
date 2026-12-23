@@ -1,0 +1,19 @@
+I got tired of having to always write the main function and the include in every file, 
+so I created this JSON in the VS Code snippets so that whenever I type the keyword cbase, 
+it puts the basic C language structure into it.
+
+This is the json code:
+
+{
+  "C base template": {
+    "prefix": "cbase",
+    "body": [
+      "#include <stdio.h>",
+      "",
+      "int main() {",
+      "    $0",
+      "}"
+    ],
+    "description": "Standard header and main functino in C"
+  }
+}
