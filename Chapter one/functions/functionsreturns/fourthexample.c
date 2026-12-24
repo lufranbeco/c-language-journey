@@ -11,5 +11,5 @@ int get_sqr(){
 int main(){
     int sqr;
     sqr = get_sqr();
-    printf("Squar: %d", sqr);
+    printf("Square: %d", sqr);
 }
