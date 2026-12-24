@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter two/ifSentence",
-      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter two/ifSentence/build/Debug/outDebug",
+      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter two/ifElseSentence",
+      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter two/ifElseSentence/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
