@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter three/charactersEntry",
-      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter three/charactersEntry/build/Debug/outDebug",
+      "cwd": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter three/charactersEntry/exercises",
+      "program": "c:/Users/Jesus M Becerra/Desktop/Lenguaje C/Chapter three/charactersEntry/exercises/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
