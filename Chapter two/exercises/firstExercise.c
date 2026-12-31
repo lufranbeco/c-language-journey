@@ -7,7 +7,10 @@ int main() {
     for(i=1; i<11; i++){
         printf("Enter a number: ");
         scanf("%d", &enteredNum);
-        if(enteredNum==magicNum) printf("CORRECT!");
+        if(enteredNum==magicNum){ 
+            printf("CORRECT!");
+            i=11;
+        }
         else{
             attemps++;
             printf("Number of attemps: %d\n", attemps);
@@ -16,9 +19,10 @@ int main() {
             printf("Game over..\n");
             i=11;
         }
-        if(enteredNum<(magicNum/2)) printf("Cold\n");
-        if(enteredNum>(magicNum*1.5)) printf("Cold\n");
-        if(enteredNum>(magicNum/2)) printf("Warm\n");
-        // if(enteredNum<(magicNum*1.5)) printf("Warm\n");
+        if((enteredNum<(magicNum*0.5))||(enteredNum>(magicNum*1.5))) printf("Cold\n");
+        if((enteredNum>(magicNum*0.5))&&(enteredNum<(magicNum*1.5))){
+            if(i!=11) printf("Warm\n");
+        }
+
     }
 }
